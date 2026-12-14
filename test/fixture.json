@@ -1,0 +1,48 @@
+{
+  "sampleKind": "csv",
+  "sampleFile": "sample.csv",
+  "column": "사업자번호",
+  "sampleCsv": "사업자번호,메모\r\n9999999906,행1\r\n",
+  "sampleValues": [
+    "9999999906"
+  ],
+  "sampleOptions": {},
+  "mock": {
+    "/rest/ecommerce_registration": {
+      "biz_no": "9999999906",
+      "count": 2,
+      "active": true,
+      "active_count": 1,
+      "representative": {
+        "신고번호": "2024-서울강남-01234",
+        "상호": "주식회사 가나다상점",
+        "운영상태": "정상영업",
+        "신고일자": "2024-03-15"
+      },
+      "cost": 10
+    }
+  },
+  "expect": {
+    "신고번호": "2024-서울강남-01234",
+    "정상영업 여부": "Y"
+  },
+  "expectedRows": [
+    {
+      "입력값": "9999999906",
+      "신고 건수": 2,
+      "정상영업 여부": "Y",
+      "신고번호": "2024-서울강남-01234",
+      "상호": "주식회사 가나다상점",
+      "운영상태": "정상영업",
+      "신고일": "2024-03-15",
+      "처리상태": "완료",
+      "플래그": ""
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/ecommerce_registration"
+  ],
+  "expectedFirstParams": {
+    "biz_no": "9999999906"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "apick-ecommerce-license-check",
+  "version": "1.0.0",
+  "description": "통신판매업 신고 확인 — 사업자번호로 통신판매업 신고 이력과 운영 상태(정상영업·휴업·폐업)를 확인합니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "ecommerce-license-check": "bin/ecommerce-license-check.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/ecommerce-license-check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "ecommerce",
+    "verification"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
